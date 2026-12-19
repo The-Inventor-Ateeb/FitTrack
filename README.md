@@ -1,8 +1,8 @@
 # FitTrack AI – Smart Fitness & Workout Companion 💪
 
-FitTrack AI is an Android-based fitness application designed to help users manage their fitness journey through personalized workout guidance, diet plans, fitness progress tracking, and an AI-powered fitness assistant.
+FitTrack AI is an Android-based fitness application designed to help users manage their fitness journey through workout guidance, diet plans, fitness activity tracking, and an AI-assisted fitness chatbot.
 
-The application provides a user-friendly interface where users can explore exercises, select fitness goals, view workout routines, and get general fitness and nutrition guidance.
+The application provides a user-friendly interface where users can explore exercises, select fitness goals, view workout routines, and access general fitness and nutrition guidance.
 
 ## ✨ Features
 
@@ -13,7 +13,7 @@ The application provides a user-friendly interface where users can explore exerc
 - **Exercise Search & Filtering:** Find exercises by name and category.
 - **Exercise Details:** View individual exercise information.
 - **Diet Plans:** Explore weekly diet and nutrition guidance.
-- **AI Fitness Assistant:** Ask fitness-related questions and receive automated guidance.
+- **AI Fitness Assistant:** Get automated responses to fitness-related questions.
 - **Progress Tracking:** View workout activity charts and workout history.
 - **User Profile:** Manage personal fitness information.
 - **Modern UI:** Clean Android interface with bottom navigation.
@@ -27,13 +27,13 @@ The application provides a user-friendly interface where users can explore exerc
 | Android Studio | Development environment |
 | Firebase Authentication | Authentication integration |
 | Firebase Firestore | Cloud database integration |
-| Firebase Storage | Storage dependency |
+| Firebase Storage | Included dependency; feature integration pending |
 | Material Components | UI components |
 | Glide | Image loading |
 | Lottie | Animations |
 | MPAndroidChart | Progress charts |
-| SharedPreferences | Local user data storage |
-| DuckDuckGo Instant Answer API | Live answer lookup for AI assistant |
+| SharedPreferences | Local data storage |
+| DuckDuckGo Instant Answer API | Live answer lookup for chatbot |
 
 ## 📱 Application Modules
 
@@ -86,29 +86,25 @@ FitTrack/
 ### Prerequisites
 
 - Android Studio
-- JDK 11 or compatible Gradle JDK
+- JDK compatible with the project's Gradle configuration
 - Android SDK
 - Internet connection
 
-### Steps
+### Installation Steps
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/FitTrack-AI.git
+git clone https://github.com/The-Inventor-Ateeb/FitTrack-AI.git
 ```
 
 2. Open the project in Android Studio.
-
 3. Wait for Gradle Sync to complete.
-
-4. Configure Firebase if you want to use Firebase services.
-
+4. Configure Firebase and add the required `google-services.json` file if using Firebase services.
 5. Connect an Android device or start an emulator.
-
 6. Click the Run button to launch the application.
 
-## 🤖 AI Assistant
+## 🤖 AI Fitness Assistant
 
 FitTrack AI includes a built-in fitness chatbot that provides general guidance related to:
 
@@ -118,11 +114,17 @@ FitTrack AI includes a built-in fitness chatbot that provides general guidance r
 - Warm-up exercises
 - General nutrition guidance
 
-The current assistant uses DuckDuckGo Instant Answer API for live answer lookups and a rule-based fitness response system as a fallback. It is not a full large-language-model chatbot.
+The current assistant uses the DuckDuckGo Instant Answer API for live answer lookups, along with a rule-based response system as a fallback.
+
+**Note:** The current chatbot is an AI-assisted feature and does not use a dedicated large language model (LLM).
 
 ## 🔥 Firebase Integration
 
-The project includes Firebase Authentication, Cloud Firestore, and Firebase Storage dependencies.
+The project includes Firebase dependencies for:
+
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage (dependency included; feature integration pending)
 
 Firebase configuration is required to enable the corresponding cloud services.
 
@@ -148,4 +150,6 @@ Android App Developer | Web Developer | Exploring AI
 
 ## 📄 License
 
-This project is intended for educational and portfolio purposes. An MIT License can be added if you wish to distribute it under that license.
+This project is developed for educational and portfolio purposes.
+
+An MIT License may be added in the future if the project is intended for open-source distribution.
